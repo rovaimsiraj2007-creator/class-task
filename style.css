@@ -1,0 +1,25 @@
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+li{
+    list-style-image: url(star.webp);
+}
+
+td,th{
+    border: 1px solid;
+    padding: 5px;
+    width: 120px;
+    
+    
+}
+.A{
+    border: 1px solid;
+    width: 250px;
+}
+
+table{
+    border-collapse: collapse ;
+}
+input,label{
+    margin: 3px;
+}
